@@ -1,1 +1,586 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Khalipa Business Mentors supports entrepreneurs, SMEs and organisations through business development, mentorship, strategy and leadership development.">
+  <title>Khalipa Business Mentors | Elevating Businesses</title>
+
+  <style>
+    :root {
+      --teal: #075B55;
+      --dark: #103A38;
+      --turquoise: #20A99B;
+      --gold: #C9A64B;
+      --white: #FFFFFF;
+      --light: #F3F7F5;
+      --text: #263B38;
+      --muted: #657570;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      line-height: 1.7;
+      background: var(--white);
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    header {
+      background: var(--white);
+      border-bottom: 1px solid #e5ece9;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .navbar {
+      min-height: 82px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .brand {
+      color: var(--teal);
+      font-size: 19px;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: 1px;
+    }
+
+    .brand span {
+      display: block;
+      color: var(--gold);
+      font-size: 10px;
+      letter-spacing: 2px;
+      margin-top: 5px;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 23px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    nav a:hover {
+      color: var(--turquoise);
+    }
+
+    .hero {
+      background: linear-gradient(120deg, #103A38, #075B55 65%, #087C70);
+      color: var(--white);
+      padding: 105px 0;
+    }
+
+    .hero-content {
+      max-width: 760px;
+    }
+
+    .eyebrow {
+      color: #E6C96F;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 6vw, 65px);
+      line-height: 1.12;
+      margin-bottom: 22px;
+    }
+
+    .hero p {
+      color: #E2EFEC;
+      font-size: 18px;
+      max-width: 650px;
+      margin-bottom: 30px;
+    }
+
+    .button {
+      display: inline-block;
+      background: var(--gold);
+      color: #172F2B;
+      padding: 13px 24px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .button:hover {
+      background: #E1C46F;
+    }
+
+    section {
+      padding: 78px 0;
+    }
+
+    .section-heading {
+      max-width: 700px;
+      margin-bottom: 35px;
+    }
+
+    .section-heading .eyebrow {
+      color: var(--teal);
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: var(--dark);
+      font-size: clamp(28px, 4vw, 39px);
+      line-height: 1.2;
+      margin-bottom: 15px;
+    }
+
+    .section-heading p,
+    .about-copy p {
+      color: var(--muted);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .about-panel {
+      background: var(--light);
+      border-left: 5px solid var(--gold);
+      padding: 30px;
+      border-radius: 5px;
+    }
+
+    .about-panel h3 {
+      color: var(--teal);
+      margin-bottom: 12px;
+    }
+
+    .about-panel p {
+      color: var(--muted);
+    }
+
+    .services {
+      background: var(--light);
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .service-card {
+      background: var(--white);
+      padding: 27px;
+      border-radius: 6px;
+      border-top: 4px solid var(--turquoise);
+      box-shadow: 0 5px 20px rgba(20, 60, 50, 0.05);
+    }
+
+    .service-card h3 {
+      color: var(--teal);
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .approach-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .approach-item {
+      padding: 10px 0;
+    }
+
+    .approach-item .number {
+      color: var(--gold);
+      font-size: 30px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .approach-item h3 {
+      color: var(--teal);
+      margin-bottom: 8px;
+    }
+
+    .approach-item p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .partnership {
+      background: var(--dark);
+      color: var(--white);
+      text-align: center;
+    }
+
+    .partnership h2 {
+      color: var(--white);
+    }
+
+    .partnership p {
+      max-width: 720px;
+      margin: 0 auto 25px;
+      color: #D8E8E3;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+
+    .contact-card {
+      background: var(--light);
+      padding: 30px;
+      border-radius: 6px;
+    }
+
+    .contact-card h3 {
+      color: var(--teal);
+      margin-bottom: 12px;
+    }
+
+    .contact-card p {
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .contact-card a {
+      color: var(--teal);
+      font-weight: 700;
+      overflow-wrap: anywhere;
+    }
+
+    footer {
+      background: #092B29;
+      color: #D8E8E3;
+      padding: 28px 0;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    footer strong {
+      color: #E6C96F;
+    }
+
+    @media (max-width: 800px) {
+      .navbar {
+        padding: 18px 0;
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      nav {
+        gap: 13px;
+      }
+
+      .hero {
+        padding: 75px 0;
+      }
+
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .service-grid,
+      .approach-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 520px) {
+      .service-grid,
+      .approach-grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 58px 0;
+      }
+
+      nav a {
+        font-size: 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container navbar">
+      <a class="brand" href="#home">
+        KHALIPA
+        <span>BUSINESS MENTORS</span>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#approach">Our Approach</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div class="eyebrow">Business Development • South Africa</div>
+        <h1>Elevating Businesses and Empowering Leaders.</h1>
+        <p>
+          Supporting enterprise growth, strengthening business capabilities
+          and developing leaders through strategic business support,
+          mentorship, innovation and collaboration.
+        </p>
+        <a class="button" href="#contact">Let's Connect</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <div class="section-heading">
+            <div class="eyebrow">Who We Are</div>
+            <h2>Building stronger businesses and capable leaders.</h2>
+          </div>
+
+          <p>
+            Khalipa Business Mentors is a South African business development
+            and mentorship organisation committed to strengthening
+            enterprises, supporting entrepreneurs and contributing to
+            sustainable economic development.
+          </p>
+          <br>
+          <p>
+            We believe that stronger businesses are built through informed
+            decisions, practical support, continuous learning and meaningful
+            partnerships.
+          </p>
+        </div>
+
+        <div class="about-panel">
+          <h3>Our Purpose</h3>
+          <p>
+            To support business growth, promote economic participation
+            and empower entrepreneurs and leaders through strategic
+            guidance, mentorship and development initiatives.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">What We Do</div>
+          <h2>Our Services and Focus Areas</h2>
+          <p>
+            Practical business support and development solutions that
+            strengthen enterprises and create opportunities for growth.
+          </p>
+        </div>
+
+        <div class="service-grid">
+
+          <article class="service-card">
+            <h3>Business Strategy</h3>
+            <p>
+              Supporting businesses with strategic thinking, planning
+              and informed decision-making.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <h3>SME Development</h3>
+            <p>
+              Supporting small and emerging enterprises to strengthen
+              their operations and growth capabilities.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <h3>Business Mentorship</h3>
+            <p>
+              Encouraging entrepreneurs through guidance, knowledge
+              sharing and business development support.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <h3>Leadership Development</h3>
+            <p>
+              Promoting leadership capacity, accountability and
+              effective organisational management.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <h3>Compliance and Business Support</h3>
+            <p>
+              Helping businesses understand and navigate important
+              business administration and compliance processes.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <h3>Innovation and Skills Development</h3>
+            <p>
+              Promoting learning, innovation and practical capabilities
+              that contribute to economic participation.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="approach">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Our Development Approach</div>
+          <h2>Creating impact through collaboration.</h2>
+          <p>
+            We recognise that sustainable development requires more
+            than individual effort. It requires knowledge, participation
+            and partnerships.
+          </p>
+        </div>
+
+        <div class="approach-grid">
+
+          <div class="approach-item">
+            <div class="number">01</div>
+            <h3>Empower</h3>
+            <p>
+              Strengthening entrepreneurs, enterprises and leaders
+              through mentorship, learning and practical support.
+            </p>
+          </div>
+
+          <div class="approach-item">
+            <div class="number">02</div>
+            <h3>Innovate</h3>
+            <p>
+              Encouraging new ideas, research and solutions that
+              respond to business and development challenges.
+            </p>
+          </div>
+
+          <div class="approach-item">
+            <div class="number">03</div>
+            <h3>Collaborate</h3>
+            <p>
+              Building meaningful relationships that support inclusive
+              economic growth and sustainable communities.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="partnership">
+      <div class="container">
+        <div class="eyebrow">Let's Build Together</div>
+        <h2>Stronger businesses. Empowered leaders. Sustainable communities.</h2>
+        <p>
+          We welcome opportunities to collaborate with entrepreneurs,
+          developers, educational institutions, government departments,
+          corporates and development partners.
+        </p>
+        <a class="button" href="mailto:khaliphabusinessmentors@gmail.com">
+          Partner With Us
+        </a>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Get In Touch</div>
+          <h2>Connect with Khalipa Business Mentors.</h2>
+          <p>
+            Have a business enquiry, partnership opportunity or
+            development initiative? We would be pleased to hear from you.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Contact Information</h3>
+            <p><strong>Organisation:</strong> Khalipa Business Mentors</p>
+            <p><strong>Location:</strong> South Africa</p>
+            <p><strong>Email:</strong></p>
+            <a href="mailto:khaliphabusinessmentors@gmail.com">
+              khaliphabusinessmentors@gmail.com
+            </a>
+          </div>
+
+          <div class="contact-card">
+            <h3>Start a Conversation</h3>
+            <p>
+              Reach out to discuss business support, mentorship,
+              strategic partnerships or collaboration opportunities.
+            </p>
+            <a href="mailto:khaliphabusinessmentors@gmail.com">
+              Send us an email →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>Khalipa Business Mentors</strong>
+      <p>Elevating Businesses and Empowering Leaders.</p>
+      <p>© 2026 Khalipa Business Mentors. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
